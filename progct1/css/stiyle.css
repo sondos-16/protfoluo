@@ -1,0 +1,996 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.div1{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(0, 0, 0,0.7);
+    z-index: 50;
+    position: fixed;    
+}
+.icon1{
+    color: white;
+    margin: 15px 30px; 
+    font-size: 25px; 
+}
+.search{
+ float: left;
+ position: absolute;
+ top: 50%;
+ right: 63%;
+ transform: translate(-50%,-50%);
+ margin: -2px 360px 0px 0px;
+}
+.text-header{
+  padding: 7px 30px;
+  border-radius: 50px;
+  border: 0px;
+
+}
+.icon2{
+    margin: 6px 10px;
+}
+.s1{
+    position: relative;
+    z-index: 3;
+    float: right;
+}
+.s2{
+    position: absolute;
+    z-index: 1;
+    float: right;
+    
+}
+.links{
+    float: right;
+    list-style: none;
+    margin-right:60px;
+}
+.links li {
+    display: inline-block;
+    margin-left:10px;
+    margin-right: 5px;
+    margin-top: 15px;
+    position: relative;
+}
+.links li a {
+    color: white;
+    width: 70px;
+    height: 20px;
+    text-align: center;
+    text-decoration: none;
+    float:left;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+li a{
+    display: inline-block;
+    text-decoration: none;
+    position: relative;
+
+}
+li a::after{
+    content: "";
+    width: 0;
+    left: 0;
+    bottom: 0;
+   height: 2px;
+   background-color: burlywood;
+   margin-top: 5px;
+   transition: 0.3s;
+   position: absolute;
+}
+li a:hover::after{
+    width: 100%;
+}
+.li{
+    display: inline-block;
+     visibility: hidden;
+}
+.li li:hover{
+    visibility: visible;
+}
+.links1{
+    background-color:black;
+    width: 150px;
+    height: 170px;
+    margin: 30px 0px 0px 20px;
+    list-style: none;
+    z-index: 6;
+    padding: 10px 10px 5px 1px;
+    border-radius: 10px;
+    border: wheat solid 1px;
+    text-transform: capitalize; 
+    position:absolute;
+    display: none;
+}
+.a2{
+    margin: 20px 0px 20px 10px;  
+}
+.links li:hover .links1{
+       display: block;
+}
+/* ............................................................................................ */
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.section1{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/photo_2025-08-20_09-08-24.jpg);
+    position: relative;
+    background-size: cover;
+}
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0,0.3);
+}
+.contant{
+    width: 60%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+   text-align: center;
+}
+.title1 {
+    color:white;
+    font-size: 45px;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.p1{
+    color: white;
+    opacity: 0.7;
+    letter-spacing: 2px;
+    margin: 15px 0px;
+}
+.btn0{
+    width: 140px;
+    padding: 17px 0px;
+    border: 0;
+    border-radius: 17px;
+    font-size: 18px;
+
+}
+.button2{
+ background-color:rgb(184, 138, 79);
+ color: white;
+ margin-left: 5px;
+}
+.button1{
+    background-color: white;
+    color: black;
+}
+.btn0:hover{
+    opacity: 0.6;
+}
+/* ................................................................................................ */
+.title2{
+    text-align: center;
+    font-size: 40px;
+    padding: 50px 0px 2px 0px;
+    text-transform: capitalize;
+}
+.hr{
+    width: 100px;
+    height: 4px;
+    margin: auto;
+    background-color:rgb(194, 149, 91);
+}
+.icon{
+    color:rgb(189, 147, 93);
+    font-size:30px ;
+    margin: 15px 0px;
+}
+.div2{
+    height: 100vh;
+}
+.div7{
+    width: 100%;
+    height: 100vh;
+}
+.section2{
+    width: 90%;
+    margin: auto;  
+ 
+}
+.div6{
+  float: left;
+  width: 25%;
+  text-align: center;
+  margin-top: 100px;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid rgb(201, 156, 99);
+  height: 200px;
+  position: relative;
+  text-transform: capitalize;
+}
+.div3{
+    margin: 0px 5%;
+    margin-top: 100px;
+}
+.div5{
+    margin: 0px 5%;
+    margin-top: 100px;
+}
+.p2{
+    color:rgb(0, 0, 0,0.7);
+
+}
+
+.btn1{
+    color:rgb(190, 152, 101);
+   border: none;
+   text-transform: capitalize;
+   font-size: 17px;
+   font-weight: bold;
+   background-color: rgb(240, 248, 255,0);
+}
+.div6::after{
+    position: absolute;
+    content:"";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(201, 162, 115);
+    opacity: 0.7;
+    z-index: -1;
+}
+.div6:hover::after{
+
+   width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  transition: 0.5s;
+}
+.div6:hover{
+   color: white;
+}
+/* ............................................................................................................... */
+
+
+.div7{
+    
+    background-color: rgb(223, 196, 158);
+    width: 100%;
+    height: 100vh;
+    z-index: 40;
+}
+.title3{
+    text-align: center;
+    font-size: 40px;
+    padding: 30px 0px 2px 0px;
+    text-transform: capitalize;
+}
+.hr1{
+    width: 100px;
+    height: 4px;
+    margin: auto;
+    margin-bottom: 50px;
+    background-color: rgb(168, 123, 63);
+}
+.section3{
+    width: 90%;
+    margin: auto; 
+    text-align: center;     
+}
+.photo1{
+    width:25% ;
+    height: 50px;
+    float: left;
+    position: relative;
+}
+.div8,.div10{
+    margin: 5px 5% 5px 5%;
+}
+
+.photo2{
+    width: 25%;
+    margin: auto;
+    height: 50px;
+    float: left;
+    margin-top: 190px;
+    position: relative;
+
+}
+.div11{
+    margin: 190px 5%;
+}
+.div13{
+    margin: 190px 5%;
+}
+.text1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-top: 75px;
+    width: 240px; 
+    height: 200px;
+    transform: translate(-50%,-50%);
+    transition: 0.1s;
+    opacity: 0;
+}
+.text1:hover{
+    opacity: 1;
+    background-color: rgb(0, 0, 0,0.7);
+}
+.text2{
+    margin-top: 75px ;
+    width: 240px; 
+    height: 200px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    transition:0.1s;
+    opacity: 0;
+}
+.text2:hover{
+    opacity: 1;
+        background-color: rgb(0, 0, 0,0.7);
+}
+.tit{
+   font-size: 30px;
+   margin-bottom: 25px;
+   text-transform:uppercase;
+   padding: 20px 10px 0px 10px ;
+   color:rgb(128, 128, 128,0.7);
+}
+.tit2{
+    font-size: 20px;
+    color: white;
+}
+.icon3{
+    padding: 30px 10px 0px 10px;
+}
+.icon3 a i{
+    color: grey;
+    background-color: white;
+    padding: 8px 10px;
+    border-radius: 10px;
+}
+
+/* .............................................................................................................. */
+.div14{
+    width: 100%;
+    height: 100vh;
+}
+.section4{
+    margin-top: 500px;
+    width: 90%;
+    margin: auto;
+}
+.title4{
+    text-align: center;
+    font-size: 40px;
+    padding: 100px 0px 10px 0px;
+    text-transform: capitalize;
+
+}
+.hr2{
+    width: 100px;
+    height: 4px;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    background-color:rgb(163, 127, 80);
+}
+.box{
+  float: left;
+  width: 25%;
+  text-align: center;
+  margin-top: 5px;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid rgb(168, 128, 76);
+  height: 190px;
+  position: relative;
+} 
+.div15,.div17{
+    margin: 0px 50px;
+}
+.div16{
+        margin: 0px 10px;
+}
+.box1{
+  float: left;
+  width: 25%;
+  text-align: center;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid rgb(170, 129, 76);
+  height: 190px;
+  position: relative;
+} 
+.div18,.div20{
+    margin: 50px 50px;
+}
+.div19{
+    margin-top: 0px;
+    margin: 50px 10px ;
+
+}
+.box2::after{
+    position: absolute;
+    content:"";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color:rgb(155, 120, 76);
+    opacity: 0.7;
+    z-index: -1;
+    
+}
+.box2:hover::after{
+
+   width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 0.5s;
+}
+.tit3{
+    padding: 20px 10px 10px 10px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.box2:hover .tit3{
+    color: rgb(168, 130, 79);
+}
+.icon4{
+    font-size: 40px ;
+    color:rgb(165, 126, 75);
+    float: left;
+    padding: 20px 5px 10px 10px;
+}
+.p3{
+        padding: 20px 20px 5px 20px;
+    color: rgb(0, 0, 0,0.7);
+    text-transform: capitalize;
+}
+.box2:hover .p3{
+    color: black;
+}
+/* ............................................................................................................ */
+.section5{
+    width: 100%;
+    height: 100vh;
+    margin-top:100px; 
+    
+}
+.title5{
+    padding: 100px 30px 0px 80px ;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: capitalize;
+}    
+.hr3{
+    width: 80px;
+    height: 5px;
+    margin: 10px 30px 0px 80px;
+    background-color: rgb(133, 94, 43);
+}
+.icon5{
+    color:rgb(109, 80, 43);
+
+}
+.div21{
+    width: 640px;
+    float: left;
+    margin-left: 50px;
+}
+.p4{
+    color: rgb(0, 0, 0,0.3);
+    margin: 20px 30px 50px 80px;
+}
+.p5{
+  color: rgb(0, 0, 0,0.5);
+      margin: 40px 30px 0px 80px;
+}
+.div22{
+    float: right;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.point{
+    list-style: none;
+    float:right;
+    width: 150px;
+    margin: 15px 250px 0px 900px;
+}
+.point1,.point2,.point3{
+    width: 17px;
+    height: 17px;
+    border-radius: 50% ;
+    float: left;
+}
+.point1{
+        background-color:burlywood;
+}
+.point2{
+    margin: 0px 15px;
+}
+.point2,.point3{
+ background-color: rgb(228, 223, 223);
+}
+.point3:hover{
+    background-color: burlywood;
+}
+.point2:hover{background-color: burlywood;
+}
+/* ........................................................................................................ */
+.section6{
+    width: 100%;
+    height: 100vh;
+}
+.div23{
+    width: 1350px;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-image: url(../img/download\ \(5\).jfif);
+    background-size: cover;
+    background-position: center;
+    margin:auto ;
+    background-attachment: fixed;
+    margin: 100px 0px 0px 0px;
+    position: relative;
+}
+.opacity{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0,0.5);
+}
+.icon6{
+    color: black;
+    font-size:45px ;
+}
+.div24{
+    float: left;
+    margin-top: 170px;
+}
+.ic1{
+    margin: 170px 0px 10px 210px;
+    text-align: center;
+}
+.ic2,.ic3{
+    margin: 170px 0px 10px 200px;
+    text-align: center;
+}
+.ic4{
+       margin: 170px 0px 10px 150px;
+       text-align: center;
+}
+.p6{
+  font-size: 20px;  
+  color: white;
+}
+.b1,.b2,.b3,.b4{margin:8px 0px 0px 0px;}
+.p7{color:white ;}
+/* ..................................................................................................... */
+.section7{
+    width: 100%;
+    height: 100vh;
+}
+.div25{
+    width: 90%;
+    margin: auto;
+}
+.title6{
+    text-align: center;
+    font-size: 40px;
+    padding: 0px 0px 2px 0px;
+    text-transform: capitalize;
+}
+.hr4{
+    width: 100px;
+    height: 4px;
+    margin: auto;
+    margin-bottom: 50px;
+    background-color:rgb(148, 112, 65);
+}
+.box3{
+    width: 23%;
+    height: 390px;
+    border-radius: 10px;
+    border: 1px rgb(136, 101, 56) solid;
+    float: left;
+    position: relative;
+}
+.div27{
+    margin: 0px 50px;
+}
+.div26{
+    margin-left: 130px;
+}
+.tit4{
+    padding: 30px 50px 10px 60px;
+   text-transform: uppercase; 
+   font-size: 17px;
+}
+.box3:hover .tit4{
+ color: rgb(121, 90, 49);
+}
+.tit5{
+    padding: 20px 20px;
+}
+.div29{
+    margin: 10px 80px;
+    width: 100px;
+    height: 100px;
+    border: 2px rgb(134, 100, 54) solid;
+    border-radius: 50%;
+}
+.tits{
+    text-transform: capitalize;
+}
+.tit6{
+    padding: 10px 40px 10px 80px;}
+
+.tit8,.tit9,.tit12,.tit13{
+       padding: 10px 40px 10px 90px;}
+.tit7,.tit10,.tit11{
+       padding: 10px 40px 10px 70px;}
+.tit14{
+       padding: 10px 40px 10px 60px;}
+.button5{
+    margin-top: 10px;
+    margin-left: 50px;
+    padding: 5px 40px;
+    border:2px rgb(128, 94, 51) solid ;
+    border-radius:10px ;
+   text-align: center;
+}
+.box3::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(168, 126, 74);
+    opacity: 0.7;
+    z-index: -1;
+    transition: 0.5s;
+}
+.box3:hover::after{
+
+   width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 0.5s;
+}
+/* .................................................................................................................. */
+.section8{
+    width: 100%;
+    height: 85vh;
+}
+.div30{
+    background-image: url(../img/download\ \(10\).jfif);
+    margin: 80px 0px 0px 0px;
+    width: 100%;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+.opacity1{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0,0.4);
+}
+    .div31{
+    background-image: url(../img/lana.jfif);
+    width: 100px;
+    background-repeat: no-repeat;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+    margin: 120px 10px 0px 250px;
+}
+.div32{
+    background-image: url(../img/len.jfif);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+    margin: 120px 10px 0px 150px;
+}
+
+
+.div33,.div34{
+        margin:120px 50px 0px 0px;
+        float: left;
+        width: 200px;
+
+}
+.div34{
+    margin:120px 0px 0px 0px;
+        float:left;
+}
+.name1{
+    color: white;
+    text-transform: capitalize;
+    font-size: 30px;
+    display: inline;    
+}
+.jop1{
+    color:rgb(109, 70, 20);
+    text-transform: capitalize;
+}
+.div35,.div36{
+    float:left ;
+    width: 350px;
+    margin: 20px 20px 0px 0px;
+}
+.p8{
+    text-transform: capitalize;
+}
+/* ....................................................................................................... */
+.section9{
+    width: 100%;
+    height: 90vh;
+}
+.title7{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 40px;
+}
+.hr5{
+    background-color:rgb(134, 99, 52);
+    width: 90px;
+    height: 4px;
+    margin: auto;
+    margin-top: 7px;
+}
+.parent{
+    width: 80%;
+    margin: auto;
+}
+.item{
+    float: left;
+    width: 30%;
+    background-color: burlywood;
+    border-radius: 10px;
+    padding: 18px 15px;
+    text-align: center;
+    position: relative;
+    margin-top: 60px;
+}
+.item2{
+    margin: 0 5%;
+    margin-top: 60px;
+}
+.imge{
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+.imge img{
+    width: 100%;
+}
+.team-icons{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgb(0, 0, 0,0.6);
+    visibility: hidden;
+}
+.item:hover .team-icons{
+    visibility: visible;
+}
+.team-icons a{
+    display: block;
+    width: 40px;
+    height: 40px;
+    color: white;
+    background-color: darkgrey;
+    margin-left: auto;
+}
+.team-icons a i{
+    line-height: 40px;
+}
+.name{
+    text-transform: capitalize;
+    margin: 10px 0px;
+}
+.p9{
+    text-transform: uppercase;
+    color: rgb(0, 0, 0,0.7);
+    margin: 10px 0px;
+}
+.item:hover .name{
+    color: white;
+}
+.item:hover .info .p9{
+    color:grey;
+}
+.item::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: gainsboro;
+    opacity: 0;
+    z-index: 5;
+    transition: 1s;
+}
+.item:hover::after{
+
+   width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  transition: 1s;
+}
+/* .......................................................................................... */
+.section10{
+    width: 100%;
+    height: 100vh;
+}
+.title8{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 50px;
+}
+.hr6{
+    background-color: rgb(122, 91, 51);
+    width: 90px;
+    height: 4px;
+    margin: auto;
+    margin-top: 7px;
+}
+.img1{
+    margin: auto;
+    background-image: url(../img/6bde5891-1efb-45cb-927a-9ea7d05d983e.jfif);
+    width: 220px;
+    height: 250px;
+    border-radius: 10px;
+}
+.img2{
+    margin: auto;
+    background-image: url(../img/bissan.jfif);
+    width: 220px;
+    height: 270px;
+    border-radius: 10px;
+}.img3{
+    margin: auto;
+    background-image: url(../img/silawe.jfif);
+    width: 220px;
+    height: 270px;
+    border-radius: 10px;
+}
+.item3{
+    float: left;
+    width: 30%;
+    border: 2px rgb(146, 109, 60) solid;
+    border-radius: 10px;
+    padding: 18px 15px;
+    text-align: center;
+    position: relative;
+    margin-top: 60px;
+}
+.item4{
+    margin: 0 5%;
+    margin-top: 60px;
+}
+.team-icons1{
+    padding: 10px 20px 0px 33px;
+    text-align: center;
+}
+.team-icons1 a i {
+    color: rgb(155, 117, 67);
+}
+.name2{
+    font-size: 15px;
+}
+.item3:hover .name2{
+    color: rgb(156, 105, 39);
+
+}
+.name2,.ico1{
+    display: inline-block;
+}
+.jop{
+    padding: 40px 0px 20px 0px;
+}
+.item3:hover .jop{
+    color: white;
+}
+.ico1{
+    float: left;
+    margin: 0px 10px 10px 10px;
+    text-align: center;
+
+}
+.p10{
+    color: rgb(0, 0, 0,0.7);
+}
+.item3:hover .p10{
+    color: rgb(156, 105, 39);
+}
+.button6{
+    color: rgb(128, 96, 56);
+    margin: 20px 0px 0px 0px;
+    border: none;
+    background-color: rgb(255, 255, 255,0);
+    font-weight: bold;
+}
+.item3::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color:rgb(158, 115, 59);
+    opacity: 0.5;
+    z-index:-2;
+    transition: 0.5s;
+}
+.item3:hover::after{
+
+   width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  transition: 0.5s;
+}
+/* ............................................................................... */
+.section11{
+    margin-top: 150px;
+    background-color: burlywood;
+    width: 100%;
+    height: 60vh;
+}
+.imge5{
+    background-image: url(../img/download\ \(9\).jfif);
+    margin: auto;
+    width: 250px;
+    height: 210px;
+    border-radius: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.ico3{
+    margin: auto;
+    padding: 20px 0px 0px 0px;
+}
+.ico2{
+    text-align: center;
+}
+.ico2 i{
+    color: white;
+    background-color:rgb(165, 128, 79);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 35px;
+    padding: 10px 5px;
+    margin: 20px 1px 10px 1px;
+}
+.ico2 i:hover{
+    background-color:rgb(197, 143, 72);  
+}
+.p11{
+    text-align: center;
+    color: rgb(0, 0, 0,0.7);
+}

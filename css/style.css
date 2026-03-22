@@ -1,0 +1,409 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body {
+font-family: "Poppins", sans-serif;
+}
+.dark-mode {
+background-color: #222;
+color: #f5f5f5;
+}
+
+ #toggleBtn {
+background-color: #ff0000;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+#toggleBtn:hover {
+background-color: #240f0f;  
+
+}
+ /* ....................................... */
+nav{
+    position: fixed;
+    z-index: 10px;
+}
+ .nav-link{
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.nav-link:hover{
+    color: #ff0000;
+    text-decoration: none;
+}
+
+/* ....................................... */
+.section-1{
+   /* height : 100vh; */
+    padding-top: 5%;
+    color: white;
+    padding-bottom: 90px;
+        background: linear-gradient(to right, #550404, #1a0000);
+ }
+.pp1{
+    color: #bd0808;
+}
+.icon-links ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin-left: 0;
+  justify-content: center;
+}
+.icon-links ul li a i{
+    font-size: 30px;
+    padding: 5px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    background-color: rgb(199, 17, 17);
+    color: rgb(26, 25, 25);
+    transition: 0.3s;
+    border: solid 1px rgb(212, 8, 8);
+}
+.icon-links ul li a i:hover{
+    box-shadow: 0px 0px 15px 5px rgba(255, 0, 0, 0.5);
+    transform: scale(1.1);
+    background-color: rgb(221, 8, 8);
+    color: white;
+}
+ .bott1{
+    background-color: #b80505;
+    color: white;
+    font-weight: 600;
+ }
+.bott1:hover{
+    background-color: #a80707;
+    box-shadow: 0px 0px 20px 0px rgb(221, 8, 8);
+ } 
+ .bott2{
+    border-color: #b80505;
+    color: #b80505;
+    font-weight: 600;
+ } 
+.bott2:hover{
+    background-color: #a80707;
+    color: white;
+    border: #a10808;
+        box-shadow: 0px 0px 20px 0px rgb(212, 8, 8);
+ } 
+
+.img1{
+  margin: 100px auto;
+  display: block;
+      animation: float 3s ease-in-out infinite;
+      /* margin: 50px 0px 0px 100px; */
+      z-index:-10px ;
+      border:  solid 3px rgb(250, 4, 4);
+    }
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+    100% { transform: translateY(0px); }
+}
+.red {
+  color: red;
+}
+.title {
+  font-size: 60px;
+  font-weight: bold;
+}
+.cursor {
+  color: red;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+/* ....................................... */
+.section-2{
+ /* height : 100vh; */
+   min-height: 100vh;
+  height: auto;
+    padding-top: 5%;
+}
+
+.ull p{
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    margin: 10px 15px 30px 15px;
+    padding: 10px;
+    width: 100px;
+    height: 44px;
+    background-color: rgba(236, 19, 19, 0.10);
+    color: rgb(248, 99, 99);
+    transition: 0.3s;
+}
+.ull p:hover{
+    box-shadow: 0px 0px 15px 5px rgba(202, 4, 4, 0.5);
+    transform: scale(1.1);
+    background-color: rgb(131, 9, 9);
+    color: white;
+}
+.bott3{
+    background-color: #b80505;
+    color: #d3d3d3;
+    font-weight: 600;
+        transition: 0.3s;
+ }
+.bott3:hover{
+    box-shadow: 0px 0px 10px 0px rgb(221, 8, 8);
+    transform: scale(1.1);
+ }
+ /* ..................................................... */
+ #skills{
+min-height: 100vh;
+  height: auto; }
+ .di1{
+    margin-top: 120px;
+    text-align: center;
+    margin: 120px 40px;
+    background-color: #070707;
+    color: white;
+    padding: 10px;
+    z-index: 5px;
+    border-radius: 10px;
+ }
+ .di1 i{
+    font-size: 40px;
+    color: #b80505;  
+ }
+ .di1:hover{
+      box-shadow: 0px 0px 20px 0px rgb(221, 8, 8);  
+  } 
+  .di1:hover i{
+        transform:rotate(20deg);
+  }
+    /* ........................................................ */
+ /* section 3 */
+ .Servic{
+    margin: 100px auto;
+ }
+ .bott4{
+    background-color: #b80505;
+    color: white;
+    font-weight: 600;
+    width: 110px;
+    height: 40px;
+        transition: 0.3s;
+ }
+.bott4:hover{
+    transform: scale(1.1);
+ }
+ .c1{
+    padding: 30px;
+    border: solid 2px #b80505;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+    height: 350px;
+ }
+.c1:hover{
+    box-shadow: 0px 0px 20px 0px rgb(221, 8, 8);
+    transform: scale(1.05);
+ }
+ .c1 p{
+     white-space: 30px;
+}
+ .c1 i{
+    font-size: 48px;
+    color: #b80505;
+    margin-bottom: 20px;
+}
+/* .................................................................. */
+.section-4{
+min-height: 100vh;
+  height: auto;
+      padding-top: 5%;
+}
+.icoons{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%; 
+    height: 255px;
+    transform: translate(-50%,-50%);
+    transition: 0.1s;
+    opacity: 0;
+    margin-top: -110px;
+    border-radius:15px 15px 0px 0px  ;
+}
+.icoons i{
+     margin: 100px 30px;
+     font-size: 30px;
+     color: #d40a0a;
+}
+.c2:hover .icoons{
+    opacity: 1;
+    background-color: rgb(0, 0, 0,0.7);
+}
+
+.bgimg{
+    position: relative;
+}
+.c2{
+    border: solid 1px #fc8888;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+    margin-top: 20px;
+        box-shadow: 0px 0px 15px 1px rgba(202, 4, 4, 0.5);
+ }
+.c2:hover{
+    box-shadow: 0px 0px 20px 0px rgb(221, 8, 8);
+    transform: translateY(-20px);
+}
+ .img2{
+    border-radius: 15px 15px 0px 0px;
+    height: 250px;
+    width: 100%;
+ }
+ .view:hover{
+    color: #b80505;
+ }
+ /* ....................................................................... */
+ /* section-5 */
+ .Section-5{
+    width: 100%;
+min-height: 100vh;
+  height: auto;
+      margin-top: 100px;
+ }
+ .imgs{
+    border-radius: 50%;
+    border: #a10808 solid 1px;
+    height: 100px;
+    width: 100px;
+    margin-top: 30px;
+    transition: 0.3s;
+ }
+ .content{
+    margin: 50px 0px;
+ }
+.d1{
+    background-color: rgb(20, 20, 20);
+    height: 350px;
+}
+.d1 h5{
+    color: rgb(182, 19, 19);
+    margin-top: 20px;
+}
+.nex{
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 0, 0, 0.7);
+    border-radius: 50%;
+    margin: 400px 10px;
+}
+.nex2{
+    margin: 370px 600px 0px 0px;
+}
+.nex1{
+    margin: 370px 0px 0px 600px;    
+}
+ /* ........................................................... */
+ /* section 6 */
+ 
+  .section-6{
+ height : 80vh;
+ padding-top: 50px;
+}
+ 
+ form .form-control{
+    background-color: black;
+    border: solid 1px #b80505;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+ }
+    form .form-control:focus{
+        box-shadow: 0px 0px 10px 0px rgb(221, 8, 8);
+        border: solid 1px #ff0000;
+        background-color: #1a0000;
+        color: white;
+    }
+    form .form-control::placeholder{
+        color: #d3d3d3;
+        font-weight: 500;
+    }
+    form .form-control:hover{
+        box-shadow: 0px 0px 10px 0px rgb(221, 8, 8);
+        border: solid 1px #ff0000;
+        background-color: #1a0000;
+        color: white;
+    }
+
+
+    @media (max-width: 768px) {
+  h1 { font-size: 28px; }
+  h2 { font-size: 22px; }
+  p  { font-size: 14px; }
+
+  .img1 {
+    width: 80% !important;
+    margin: auto;
+  }
+}
+
+    /* ............................................................... */
+footer{
+    height: 60px;
+}
+.icon-link ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin-left: 300px;
+    padding-top:10px;
+}
+.icon-link ul li a i{
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    background-color: rgb(110, 110, 110);
+    color: rgb(26, 25, 25);
+    transition: 0.3s;
+    border: solid 1px rgb(212, 8, 8);
+}
+.icon-link ul li a i:hover{
+    box-shadow: 0px 0px 15px 5px rgba(255, 0, 0, 0.5);
+    transform: scale(1.1);
+    background-color: rgb(221, 8, 8);
+    color: white;
+}
+   .hearte{
+     animation: hearte 1.2s ease-in-out 0s infinite;
+     transform-style: preserve-3d;   
+}
+@keyframes hearte{
+    0%{
+        transform: translateZ(0px) scale(1.5);
+        color: black;
+    }
+    50%{
+        color: red;
+                transform: translateZ(150px) scale(1.5);
+
+    }
+    100%{
+                transform: translateZ(0px) scale(1.5);
+      color: black;
+    }
+}
+/* ............................................................... */
